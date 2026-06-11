@@ -1,0 +1,18 @@
+export default {
+  昆明市: { population: 860, gdp: "7864亿", area: "21012平方公里" },
+  曲靖市: { population: 576, gdp: "3802亿", area: "28904平方公里" },
+  玉溪市: { population: 230, gdp: "2556亿", area: "15285平方公里" },
+  保山市: { population: 243, gdp: "1260亿", area: "19040平方公里" },
+  昭通市: { population: 509, gdp: "1652亿", area: "23021平方公里" },
+  丽江市: { population: 125, gdp: "620亿", area: "20600平方公里" },
+  普洱市: { population: 240, gdp: "985亿", area: "45385平方公里" },
+  临沧市: { population: 235, gdp: "1007亿", area: "24469平方公里" },
+  楚雄彝族自治州: { population: 265, gdp: "1820亿", area: "28438平方公里" },
+  红河哈尼族彝族自治州: { population: 447, gdp: "2832亿", area: "32929平方公里" },
+  文山壮族苗族自治州: { population: 363, gdp: "1350亿", area: "31408平方公里" },
+  西双版纳傣族自治州: { population: 130, gdp: "700亿", area: "19125平方公里" },
+  大理白族自治州: { population: 333, gdp: "1670亿", area: "29459平方公里" },
+  德宏傣族景颇族自治州: { population: 131, gdp: "590亿", area: "11526平方公里" },
+  怒江傈僳族自治州: { population: 55, gdp: "250亿", area: "14703平方公里" },
+  迪庆藏族自治州: { population: 41, gdp: "310亿", area: "23870平方公里" },
+} satisfies Record<string, { population: number; gdp: string; area: string }>;
